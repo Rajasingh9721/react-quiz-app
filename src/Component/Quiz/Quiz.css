@@ -1,0 +1,80 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    width: 600px;
+    margin: auto;
+    display: flex;
+    background-color: white;
+    flex-direction: column;
+    margin-top: 50px;
+    gap: 20px;
+    padding: 40px 50px;
+    border-radius: 10px;
+}
+
+hr {
+    height: 2px;
+    border: none;
+    background-color: grey;
+}
+
+.container h2 {
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.container ul li {
+    display: flex;
+    align-items: center;
+    height: 50px;
+    padding-left: 15px;
+    border: 1px solid grey;
+    border-radius: 8px;
+    font-size: 20px;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+.container button {
+    margin: auto;
+    width: 150px;
+    background-color: rgb(10, 10, 95);
+    color: white;
+    font-size: 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-family: 500;
+    padding: 10px 0px;
+}
+
+.container .index {
+    margin: auto;
+    font-size: 18px;
+}
+
+.container .wrong {
+    background-color: rgb(228, 149, 149);
+    border-color: red;
+}
+
+.container .correct {
+    background-color: rgb(136, 236, 136);
+    border-color: rgb(7, 153, 116);
+}
+
+.disabled1 {
+    background-color: grey;
+    cursor: not-allowed;
+    pointer-events: none;
+    opacity: 0.6;
+}
+
+.active {
+    /* display: block; */
+    background-color: blue;
+    cursor: pointer;
+}
