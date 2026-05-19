@@ -1,15 +1,30 @@
 {
   "name": "quiz-app",
-  "private": true,
   "version": "0.0.0",
+  "private": true,
+  "description": "This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.",
+  "homepage": "https://github.com/rajasingh9721/react-quiz-app2026#readme",
+  "bugs": {
+    "url": "https://github.com/rajasingh9721/react-quiz-app2026/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rajasingh9721/react-quiz-app2026.git"
+  },
+  "license": "ISC",
+  "author": "",
   "type": "module",
+  "main": "eslint.config.js",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build,": "vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "predeploy": "npm run build",
+    "deploy": "gp-pages -d dist"
   },
   "dependencies": {
+    "gh-pages": "^6.3.0",
     "react": "^19.2.6",
     "react-dom": "^19.2.6"
   },
@@ -23,5 +38,6 @@
     "eslint-plugin-react-refresh": "^0.5.2",
     "globals": "^17.6.0",
     "vite": "^8.0.12"
-  }
+  },
+  "home": "https://github.com/Rajasingh9721/react-quiz-app.git"
 }
